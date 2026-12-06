@@ -1,14 +1,6 @@
 {
   "episodes" : [
     {
-      "airDate" : "2026-12-06",
-      "code" : "S06E06",
-      "network" : "Prime Video",
-      "poster" : "https://image.tmdb.org/t/p/w154/nr0r7YTn1l84KLG1iCSO5ofHTvO.jpg",
-      "show" : "The Chosen",
-      "title" : "7:00am - 8:30am"
-    },
-    {
       "airDate" : "2026-12-07",
       "code" : "S09E09",
       "network" : "CBS",
@@ -193,5 +185,5 @@
       "title" : "Episode 1"
     }
   ],
-  "generated" : "2026-12-06T02:45:04Z"
+  "generated" : "2026-12-06T09:00:00Z"
 }
