@@ -114,6 +114,14 @@
     },
     {
       "airDate" : "2027-01-14",
+      "code" : "S03E02",
+      "network" : "Max",
+      "poster" : "https://image.tmdb.org/t/p/w154/kvFSpESyBZMjaeOJDx7RS3P1jey.jpg",
+      "show" : "The Pitt",
+      "title" : "Episode 2"
+    },
+    {
+      "airDate" : "2027-01-14",
       "code" : "S02E02",
       "network" : "Netflix",
       "poster" : "https://image.tmdb.org/t/p/w154/ykZ7hlShkdRQaL2aiieXdEMmrLb.jpg",
@@ -175,7 +183,15 @@
       "poster" : "https://image.tmdb.org/t/p/w154/81IhL3ckAgJ9J8vHazlUA5BNs8G.jpg",
       "show" : "Boston Blue",
       "title" : "Episode 9"
+    },
+    {
+      "airDate" : "2027-01-20",
+      "code" : "S02E01",
+      "network" : "Disney+",
+      "poster" : "https://image.tmdb.org/t/p/w154/eiJeWeCAEZAmRppnXHiTWDcCd3Q.jpg",
+      "show" : "Ahsoka",
+      "title" : "Episode 1"
     }
   ],
-  "generated" : "2026-12-03T03:34:39Z"
+  "generated" : "2026-12-06T02:45:04Z"
 }
