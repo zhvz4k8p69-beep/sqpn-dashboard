@@ -1,14 +1,6 @@
 {
   "episodes" : [
     {
-      "airDate" : "2026-12-07",
-      "code" : "S09E09",
-      "network" : "CBS",
-      "poster" : "https://image.tmdb.org/t/p/w154/br3xWBUu7W0dXsMev0XXVvoMxuE.jpg",
-      "show" : "FBI",
-      "title" : "Perdition"
-    },
-    {
       "airDate" : "2026-12-11",
       "code" : "S02E07",
       "network" : "CBS",
@@ -193,5 +185,5 @@
       "title" : "Episode 3"
     }
   ],
-  "generated" : "2026-12-07T02:45:01Z"
+  "generated" : "2026-12-07T09:00:00Z"
 }
