@@ -1,30 +1,6 @@
 {
   "episodes" : [
     {
-      "airDate" : "2026-12-11",
-      "code" : "S02E07",
-      "network" : "CBS",
-      "poster" : "https://image.tmdb.org/t/p/w154/hBrbAYp4SGMkNYZGPeFhEd0xW7Z.jpg",
-      "show" : "Sheriff Country",
-      "title" : "Stand Your Ground"
-    },
-    {
-      "airDate" : "2026-12-11",
-      "code" : "S05E07",
-      "network" : "CBS",
-      "poster" : "https://image.tmdb.org/t/p/w154/6XnA02VRG4dhBpTZWGZuXQdYGDW.jpg",
-      "show" : "Fire Country",
-      "title" : "Fight the Future"
-    },
-    {
-      "airDate" : "2026-12-11",
-      "code" : "S02E07",
-      "network" : "CBS",
-      "poster" : "https://image.tmdb.org/t/p/w154/81IhL3ckAgJ9J8vHazlUA5BNs8G.jpg",
-      "show" : "Boston Blue",
-      "title" : "Crisis"
-    },
-    {
       "airDate" : "2026-12-14",
       "code" : "S00E332",
       "network" : "Prime Video",
@@ -193,5 +169,5 @@
       "title" : "Episode 11"
     }
   ],
-  "generated" : "2026-12-08T02:45:01Z"
+  "generated" : "2026-12-11T09:00:00Z"
 }
