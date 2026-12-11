@@ -1,63 +1,63 @@
 {
   "title": "This Week's Menu",
-  "range": "December 4 - 10, 2026",
-  "updated": "2026-12-04T08:23:40-05:00",
+  "range": "December 11 - 17, 2026",
+  "updated": "2026-12-10T19:58:54-05:00",
   "days": [
     {
-      "date": "2026-12-04",
+      "date": "2026-12-11",
       "day": "Friday",
-      "cook": "Melanie",
-      "meal": "Miso Glazed Salmon",
+      "cook": "Dom",
+      "meal": "Bang Bang Shrimp and Mussels in White Wine",
       "alt": null,
       "events": []
     },
     {
-      "date": "2026-12-05",
+      "date": "2026-12-12",
       "day": "Saturday",
-      "cook": "Melanie",
-      "meal": "À la Carte",
-      "alt": null,
-      "events": []
-    },
-    {
-      "date": "2026-12-06",
-      "day": "Sunday",
       "cook": "Dom",
-      "meal": "Classic Roast Beef and Gravy",
-      "alt": null,
-      "events": []
-    },
-    {
-      "date": "2026-12-07",
-      "day": "Monday",
-      "cook": "Dom",
-      "meal": "Burritos",
-      "alt": null,
-      "events": []
-    },
-    {
-      "date": "2026-12-08",
-      "day": "Tuesday",
-      "cook": "Melanie",
-      "meal": "Asian Noodle Soup",
+      "meal": "Bourbon Grilled Steak Tips",
       "alt": null,
       "events": [
-        "Immaculate Conception"
+        "Our Lady of Guadalupe"
       ]
     },
     {
-      "date": "2026-12-09",
-      "day": "Wednesday",
+      "date": "2026-12-13",
+      "day": "Sunday",
       "cook": "Dom",
-      "meal": "Ikea Swedish Meatballs",
+      "meal": "French Onion Soup",
       "alt": null,
       "events": []
     },
     {
-      "date": "2026-12-10",
-      "day": "Thursday",
+      "date": "2026-12-14",
+      "day": "Monday",
       "cook": "Melanie",
-      "meal": "Tacos",
+      "meal": "Tuna Sandwiches",
+      "alt": null,
+      "events": []
+    },
+    {
+      "date": "2026-12-15",
+      "day": "Tuesday",
+      "cook": "Dom",
+      "meal": "Fried Rice",
+      "alt": null,
+      "events": []
+    },
+    {
+      "date": "2026-12-16",
+      "day": "Wednesday",
+      "cook": "Melanie",
+      "meal": "Egg-Lemon Soup with Chicken (Avgolemono)",
+      "alt": null,
+      "events": []
+    },
+    {
+      "date": "2026-12-17",
+      "day": "Thursday",
+      "cook": "Dom",
+      "meal": "Chicken Stir Fry",
       "alt": null,
       "events": []
     }
