@@ -167,7 +167,15 @@
       "poster" : "https://image.tmdb.org/t/p/w154/6XnA02VRG4dhBpTZWGZuXQdYGDW.jpg",
       "show" : "Fire Country",
       "title" : "Episode 11"
+    },
+    {
+      "airDate" : "2027-01-28",
+      "code" : "S03E04",
+      "network" : "Max",
+      "poster" : "https://image.tmdb.org/t/p/w154/kvFSpESyBZMjaeOJDx7RS3P1jey.jpg",
+      "show" : "The Pitt",
+      "title" : "Episode 4"
     }
   ],
-  "generated" : "2026-12-12T09:00:02Z"
+  "generated" : "2026-12-14T02:45:01Z"
 }
