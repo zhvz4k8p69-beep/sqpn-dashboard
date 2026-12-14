@@ -1,22 +1,6 @@
 {
   "episodes" : [
     {
-      "airDate" : "2026-12-14",
-      "code" : "S00E332",
-      "network" : "Prime Video",
-      "poster" : "https://image.tmdb.org/t/p/w154/nr0r7YTn1l84KLG1iCSO5ofHTvO.jpg",
-      "show" : "The Chosen",
-      "title" : "The Three Kings"
-    },
-    {
-      "airDate" : "2026-12-14",
-      "code" : "S09E10",
-      "network" : "CBS",
-      "poster" : "https://image.tmdb.org/t/p/w154/br3xWBUu7W0dXsMev0XXVvoMxuE.jpg",
-      "show" : "FBI",
-      "title" : "Albatross"
-    },
-    {
       "airDate" : "2026-12-18",
       "code" : "S02E08",
       "network" : "CBS",
@@ -177,5 +161,5 @@
       "title" : "Episode 4"
     }
   ],
-  "generated" : "2026-12-14T02:45:01Z"
+  "generated" : "2026-12-14T09:00:00Z"
 }
