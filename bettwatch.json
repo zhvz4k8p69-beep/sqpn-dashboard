@@ -159,7 +159,15 @@
       "poster" : "https://image.tmdb.org/t/p/w154/kvFSpESyBZMjaeOJDx7RS3P1jey.jpg",
       "show" : "The Pitt",
       "title" : "Episode 4"
+    },
+    {
+      "airDate" : "2027-01-29",
+      "code" : "S05E12",
+      "network" : "CBS",
+      "poster" : "https://image.tmdb.org/t/p/w154/6XnA02VRG4dhBpTZWGZuXQdYGDW.jpg",
+      "show" : "Fire Country",
+      "title" : "Episode 12"
     }
   ],
-  "generated" : "2026-12-14T09:00:00Z"
+  "generated" : "2026-12-15T02:45:00Z"
 }
