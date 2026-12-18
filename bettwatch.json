@@ -1,36 +1,12 @@
 {
   "episodes" : [
     {
-      "airDate" : "2026-12-18",
-      "code" : "S02E08",
-      "network" : "CBS",
-      "poster" : "https://image.tmdb.org/t/p/w154/hBrbAYp4SGMkNYZGPeFhEd0xW7Z.jpg",
-      "show" : "Sheriff Country",
-      "title" : "Justice Delayed"
-    },
-    {
-      "airDate" : "2026-12-18",
-      "code" : "S05E08",
-      "network" : "CBS",
-      "poster" : "https://image.tmdb.org/t/p/w154/6XnA02VRG4dhBpTZWGZuXQdYGDW.jpg",
-      "show" : "Fire Country",
-      "title" : "Let It Burn"
-    },
-    {
-      "airDate" : "2026-12-18",
-      "code" : "S02E08",
-      "network" : "CBS",
-      "poster" : "https://image.tmdb.org/t/p/w154/81IhL3ckAgJ9J8vHazlUA5BNs8G.jpg",
-      "show" : "Boston Blue",
-      "title" : "Chaos"
-    },
-    {
       "airDate" : "2027-01-06",
       "code" : "S09E01",
       "network" : "ABC",
       "poster" : "https://image.tmdb.org/t/p/w154/70kTz0OmjjZe7zHvIDrq2iKW7PJ.jpg",
       "show" : "The Rookie",
-      "title" : "Episode 1"
+      "title" : "Once Upon a Time"
     },
     {
       "airDate" : "2027-01-07",
@@ -55,6 +31,14 @@
       "poster" : "https://image.tmdb.org/t/p/w154/6XnA02VRG4dhBpTZWGZuXQdYGDW.jpg",
       "show" : "Fire Country",
       "title" : "It’s Here"
+    },
+    {
+      "airDate" : "2027-01-13",
+      "code" : "S09E02",
+      "network" : "ABC",
+      "poster" : "https://image.tmdb.org/t/p/w154/70kTz0OmjjZe7zHvIDrq2iKW7PJ.jpg",
+      "show" : "The Rookie",
+      "title" : "Safe"
     },
     {
       "airDate" : "2027-01-14",
@@ -145,6 +129,14 @@
       "title" : "Episode 1"
     },
     {
+      "airDate" : "2027-01-20",
+      "code" : "S09E03",
+      "network" : "ABC",
+      "poster" : "https://image.tmdb.org/t/p/w154/70kTz0OmjjZe7zHvIDrq2iKW7PJ.jpg",
+      "show" : "The Rookie",
+      "title" : "Episode 3"
+    },
+    {
       "airDate" : "2027-01-21",
       "code" : "S03E03",
       "network" : "Max",
@@ -185,6 +177,14 @@
       "title" : "Displaced"
     },
     {
+      "airDate" : "2027-01-27",
+      "code" : "S09E04",
+      "network" : "ABC",
+      "poster" : "https://image.tmdb.org/t/p/w154/70kTz0OmjjZe7zHvIDrq2iKW7PJ.jpg",
+      "show" : "The Rookie",
+      "title" : "Episode 4"
+    },
+    {
       "airDate" : "2027-01-28",
       "code" : "S03E04",
       "network" : "Max",
@@ -201,5 +201,5 @@
       "title" : "Bold Move"
     }
   ],
-  "generated" : "2026-12-17T03:35:31Z"
+  "generated" : "2026-12-18T09:00:03Z"
 }
