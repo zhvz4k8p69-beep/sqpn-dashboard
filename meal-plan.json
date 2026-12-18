@@ -1,63 +1,61 @@
 {
   "title": "This Week's Menu",
-  "range": "December 11 - 17, 2026",
-  "updated": "2026-12-10T19:58:54-05:00",
+  "range": "December 18 - 24, 2026",
+  "updated": "2026-12-17T19:49:43-05:00",
   "days": [
     {
-      "date": "2026-12-11",
+      "date": "2026-12-18",
       "day": "Friday",
-      "cook": "Dom",
-      "meal": "Bang Bang Shrimp and Mussels in White Wine",
+      "cook": "Melanie",
+      "meal": "Miso Glazed Salmon and White Fish",
       "alt": null,
       "events": []
     },
     {
-      "date": "2026-12-12",
+      "date": "2026-12-19",
       "day": "Saturday",
       "cook": "Dom",
-      "meal": "Bourbon Grilled Steak Tips",
-      "alt": null,
-      "events": [
-        "Our Lady of Guadalupe"
-      ]
+      "meal": "Soy Sauce Chicken Wings",
+      "alt": "Buffalo Wings",
+      "events": []
     },
     {
-      "date": "2026-12-13",
+      "date": "2026-12-20",
       "day": "Sunday",
-      "cook": "Dom",
-      "meal": "French Onion Soup",
+      "cook": "Melanie",
+      "meal": "Instant Pot Pulled Pork",
       "alt": null,
       "events": []
     },
     {
-      "date": "2026-12-14",
+      "date": "2026-12-21",
       "day": "Monday",
-      "cook": "Melanie",
-      "meal": "Tuna Sandwiches",
-      "alt": null,
-      "events": []
-    },
-    {
-      "date": "2026-12-15",
-      "day": "Tuesday",
       "cook": "Dom",
-      "meal": "Fried Rice",
+      "meal": "Hamburgers and Hot Dogs",
       "alt": null,
       "events": []
     },
     {
-      "date": "2026-12-16",
-      "day": "Wednesday",
+      "date": "2026-12-22",
+      "day": "Tuesday",
       "cook": "Melanie",
-      "meal": "Egg-Lemon Soup with Chicken (Avgolemono)",
+      "meal": "Cuban Rice and Beans",
       "alt": null,
       "events": []
     },
     {
-      "date": "2026-12-17",
+      "date": "2026-12-23",
+      "day": "Wednesday",
+      "cook": "Dom",
+      "meal": "Pasta and Sauce",
+      "alt": null,
+      "events": []
+    },
+    {
+      "date": "2026-12-24",
       "day": "Thursday",
       "cook": "Dom",
-      "meal": "Chicken Stir Fry",
+      "meal": "Steamed Lobster",
       "alt": null,
       "events": []
     }
