@@ -199,7 +199,15 @@
       "poster" : "https://image.tmdb.org/t/p/w154/6XnA02VRG4dhBpTZWGZuXQdYGDW.jpg",
       "show" : "Fire Country",
       "title" : "Bold Move"
+    },
+    {
+      "airDate" : "2027-02-03",
+      "code" : "S09E05",
+      "network" : "ABC",
+      "poster" : "https://image.tmdb.org/t/p/w154/70kTz0OmjjZe7zHvIDrq2iKW7PJ.jpg",
+      "show" : "The Rookie",
+      "title" : "Episode 5"
     }
   ],
-  "generated" : "2026-12-18T09:00:03Z"
+  "generated" : "2026-12-20T02:45:01Z"
 }
