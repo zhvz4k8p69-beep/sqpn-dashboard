@@ -207,7 +207,15 @@
       "poster" : "https://image.tmdb.org/t/p/w154/70kTz0OmjjZe7zHvIDrq2iKW7PJ.jpg",
       "show" : "The Rookie",
       "title" : "Episode 5"
+    },
+    {
+      "airDate" : "2027-02-04",
+      "code" : "S03E05",
+      "network" : "Max",
+      "poster" : "https://image.tmdb.org/t/p/w154/kvFSpESyBZMjaeOJDx7RS3P1jey.jpg",
+      "show" : "The Pitt",
+      "title" : "Episode 5"
     }
   ],
-  "generated" : "2026-12-20T02:45:01Z"
+  "generated" : "2026-12-21T02:45:01Z"
 }
