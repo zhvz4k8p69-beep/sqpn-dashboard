@@ -14,13 +14,13 @@
       "network" : "Max",
       "poster" : "https://image.tmdb.org/t/p/w154/kvFSpESyBZMjaeOJDx7RS3P1jey.jpg",
       "show" : "The Pitt",
-      "title" : "Episode 1"
+      "title" : "6:00 A.M."
     },
     {
       "airDate" : "2027-01-08",
       "code" : "S02E09",
       "network" : "CBS",
-      "poster" : "https://image.tmdb.org/t/p/w154/hBrbAYp4SGMkNYZGPeFhEd0xW7Z.jpg",
+      "poster" : "https://image.tmdb.org/t/p/w154/uSSzKMBWVxcXDrgBf2sFngOPjhg.jpg",
       "show" : "Sheriff Country",
       "title" : "Call the Doctor"
     },
@@ -46,7 +46,7 @@
       "network" : "Max",
       "poster" : "https://image.tmdb.org/t/p/w154/kvFSpESyBZMjaeOJDx7RS3P1jey.jpg",
       "show" : "The Pitt",
-      "title" : "Episode 2"
+      "title" : "7:00 A.M."
     },
     {
       "airDate" : "2027-01-14",
@@ -100,7 +100,7 @@
       "airDate" : "2027-01-15",
       "code" : "S02E10",
       "network" : "CBS",
-      "poster" : "https://image.tmdb.org/t/p/w154/hBrbAYp4SGMkNYZGPeFhEd0xW7Z.jpg",
+      "poster" : "https://image.tmdb.org/t/p/w154/uSSzKMBWVxcXDrgBf2sFngOPjhg.jpg",
       "show" : "Sheriff Country",
       "title" : "The County Line"
     },
@@ -116,7 +116,7 @@
       "airDate" : "2027-01-15",
       "code" : "S02E09",
       "network" : "CBS",
-      "poster" : "https://image.tmdb.org/t/p/w154/81IhL3ckAgJ9J8vHazlUA5BNs8G.jpg",
+      "poster" : "https://image.tmdb.org/t/p/w154/aLvmzmwDF5FfS1NGBNtdZtDmZL3.jpg",
       "show" : "Boston Blue",
       "title" : "Closure"
     },
@@ -142,13 +142,13 @@
       "network" : "Max",
       "poster" : "https://image.tmdb.org/t/p/w154/kvFSpESyBZMjaeOJDx7RS3P1jey.jpg",
       "show" : "The Pitt",
-      "title" : "Episode 3"
+      "title" : "8:00 A.M."
     },
     {
       "airDate" : "2027-01-22",
       "code" : "S02E11",
       "network" : "CBS",
-      "poster" : "https://image.tmdb.org/t/p/w154/hBrbAYp4SGMkNYZGPeFhEd0xW7Z.jpg",
+      "poster" : "https://image.tmdb.org/t/p/w154/uSSzKMBWVxcXDrgBf2sFngOPjhg.jpg",
       "show" : "Sheriff Country",
       "title" : "Dead to Rights"
     },
@@ -164,7 +164,7 @@
       "airDate" : "2027-01-22",
       "code" : "S02E10",
       "network" : "CBS",
-      "poster" : "https://image.tmdb.org/t/p/w154/81IhL3ckAgJ9J8vHazlUA5BNs8G.jpg",
+      "poster" : "https://image.tmdb.org/t/p/w154/aLvmzmwDF5FfS1NGBNtdZtDmZL3.jpg",
       "show" : "Boston Blue",
       "title" : "Objects of Utility"
     },
@@ -190,7 +190,7 @@
       "network" : "Max",
       "poster" : "https://image.tmdb.org/t/p/w154/kvFSpESyBZMjaeOJDx7RS3P1jey.jpg",
       "show" : "The Pitt",
-      "title" : "Episode 4"
+      "title" : "9:00 A.M."
     },
     {
       "airDate" : "2027-01-29",
@@ -214,8 +214,8 @@
       "network" : "Max",
       "poster" : "https://image.tmdb.org/t/p/w154/kvFSpESyBZMjaeOJDx7RS3P1jey.jpg",
       "show" : "The Pitt",
-      "title" : "Episode 5"
+      "title" : "10:00 A.M."
     }
   ],
-  "generated" : "2026-12-21T02:45:01Z"
+  "generated" : "2026-12-21T04:12:23Z"
 }
