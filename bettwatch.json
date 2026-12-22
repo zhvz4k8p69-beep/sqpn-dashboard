@@ -178,6 +178,14 @@
     },
     {
       "airDate" : "2027-01-27",
+      "code" : "S02E02",
+      "network" : "Disney+",
+      "poster" : "https://image.tmdb.org/t/p/w154/eiJeWeCAEZAmRppnXHiTWDcCd3Q.jpg",
+      "show" : "Ahsoka",
+      "title" : "Episode 2"
+    },
+    {
+      "airDate" : "2027-01-27",
       "code" : "S09E04",
       "network" : "ABC",
       "poster" : "https://image.tmdb.org/t/p/w154/70kTz0OmjjZe7zHvIDrq2iKW7PJ.jpg",
@@ -225,5 +233,5 @@
       "title" : "Risk a Lot to Save a Lot"
     }
   ],
-  "generated" : "2026-12-22T02:45:01Z"
+  "generated" : "2026-12-22T09:00:03Z"
 }
