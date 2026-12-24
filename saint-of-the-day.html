@@ -11,67 +11,51 @@
   /* DAKboard is landscape; this is a tall portrait column centered on it.
      width = min(94vw, 60vh) keeps the column narrower than it is tall. */
   .frame { width: min(94vw, 60vh); min-height: 100vh; display: flex; flex-direction: column; padding: 3.5vh 2.2vh; }
-  header { text-align: center; border-bottom: 2px solid #d9b65f; padding-bottom: 1.8vh; margin-bottom: 1.8vh; }
-  .eyebrow { font-size: 1.4vh; letter-spacing: 0.18em; text-transform: uppercase; color: #ecd9a6; margin-bottom: 0.7vh; }
-  h1 { font-size: 3.2vh; font-weight: 800; letter-spacing: 0.01em; color: #d9b65f; line-height: 1.1; }
+  header { text-align: center; border-bottom: 2px solid #9b7fc4; padding-bottom: 1.8vh; margin-bottom: 1.8vh; }
+  .eyebrow { font-size: 1.4vh; letter-spacing: 0.18em; text-transform: uppercase; color: #c9b6e6; margin-bottom: 0.7vh; }
+  h1 { font-size: 3.2vh; font-weight: 800; letter-spacing: 0.01em; color: #9b7fc4; line-height: 1.1; }
   .date { font-size: 1.6vh; color: #b8ad9e; margin-top: 0.8vh; letter-spacing: 0.02em; }
-  .rank { display: inline-block; margin-top: 1.0vh; font-size: 1.2vh; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; color: #14110f; background: #d9b65f; padding: 0.4vh 1.3vh; border-radius: 999px; }
+  .rank { display: inline-block; margin-top: 1.0vh; font-size: 1.2vh; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; color: #14110f; background: #9b7fc4; padding: 0.4vh 1.3vh; border-radius: 999px; }
   .superseded { font-size: 1.2vh; color: #6b6459; margin-top: 0.9vh; font-style: italic; }
   .saint { flex: 0 0 auto; text-align: center; padding: 0.8vh 0 2.0vh; border-bottom: 1px solid #2c2620; margin-bottom: 1.8vh; }
   .saint-name { font-size: 2.6vh; font-weight: 700; color: #ffffff; line-height: 1.12; }
-  .saint-sub { font-size: 1.5vh; color: #ecd9a6; margin-top: 0.7vh; font-style: italic; }
+  .saint-sub { font-size: 1.5vh; color: #c9b6e6; margin-top: 0.7vh; font-style: italic; }
   .saint-blurb { font-size: 1.8vh; color: #e7ded2; line-height: 1.45; margin-top: 1.5vh; }
   .saint-blurb.quote { font-style: italic; }
   .saint-blurb.quote::before { content: "\201C"; }
   .saint-blurb.quote::after { content: "\201D"; }
   .saint-cite { font-size: 1.2vh; color: #8a8175; margin-top: 1.2vh; }
-  .saint-cite a, .reading a, .full-link { color: #ecd9a6; text-decoration: none; }
+  .saint-cite a, .reading a, .full-link { color: #c9b6e6; text-decoration: none; }
   .readings { flex: 1 1 auto; display: flex; flex-direction: column; }
-  .readings h2 { font-size: 1.4vh; letter-spacing: 0.2em; text-transform: uppercase; color: #ecd9a6; margin-bottom: 1.0vh; text-align: center; }
+  .readings h2 { font-size: 1.4vh; letter-spacing: 0.2em; text-transform: uppercase; color: #c9b6e6; margin-bottom: 1.0vh; text-align: center; }
   .reading { display: flex; justify-content: space-between; align-items: baseline; gap: 1.3vh; padding: 0.9vh 0; border-bottom: 1px solid #221d18; }
   .r-label { font-size: 1.5vh; color: #9a8f80; text-transform: uppercase; letter-spacing: 0.04em; flex: 0 0 auto; }
   .r-cite { font-size: 1.7vh; font-weight: 600; color: #ffffff; text-align: right; }
   .gist { font-size: 1.6vh; color: #c9bfb0; line-height: 1.5; margin-top: 1.6vh; font-style: italic; text-align: center; }
   .full-link { display: block; text-align: center; margin-top: 1.8vh; font-size: 1.5vh; font-weight: 600; }
   footer { text-align: center; font-size: 1.1vh; color: #5c554c; margin-top: 2.0vh; }
-
-  .o-ant { text-align: center; padding: 1.4vh 1.6vh 1.6vh; margin-bottom: 1.8vh; border: 1px solid #d9b65f; border-radius: 1.0vh; background: rgba(155,127,196,0.08); }
-  .o-ant .o-eyebrow { font-size: 1.2vh; letter-spacing: 0.2em; text-transform: uppercase; color: #ecd9a6; }
-  .o-ant .o-latin { font-size: 2.4vh; font-weight: 700; color: #ffffff; margin-top: 0.7vh; font-style: italic; }
-  .o-ant .o-english { font-size: 1.6vh; color: #ecd9a6; margin-top: 0.4vh; }
-  .o-ant .o-text { font-size: 1.6vh; color: #e7ded2; line-height: 1.45; margin-top: 1.1vh; font-style: italic; }
-  .o-ant .o-note { font-size: 1.1vh; color: #8a8175; margin-top: 1.0vh; }
 </style>
 </head>
 <body>
   <div class="frame">
     <header>
       <div class="eyebrow">Saint &amp; Readings of the Day</div>
-      <h1>Wednesday of the Fourth Week of Advent</h1>
-      <div class="date">Wednesday, December 23, 2026</div>
+      <h1>Thursday of the Fourth Week of Advent</h1>
+      <div class="date">Thursday, December 24, 2026</div>
       <span class="rank">Weekday</span>
     </header>
-    <section class="saint">
-      <div class="saint-name">Saint John of Kanty</div>
-      <div class="saint-sub">Priest</div>
-      <div class="saint-blurb">A Kraków theology professor who taught Scripture for the rest of his life. He made a pilgrimage to Jerusalem hoping to be martyred by the Turks, and four more to Rome.</div>
-      <div class="saint-cite">Source: <a href="https://www.franciscanmedia.org/saint-of-the-day/saint-john-of-kanty/">Franciscan Media</a></div>
-    </section>
-    <section class="o-ant">
-      <div class="o-eyebrow">O Antiphon of the Day</div>
-      <div class="o-latin">O Emmanuel</div>
-      <div class="o-english">O Emmanuel</div>
-      <div class="o-note">Sung before the Magnificat at Evening Prayer, Dec 17-23</div>
+    <section class="saint no-saint">
+      <div class="saint-blurb">The Church keeps this day itself — no individual saint is assigned.</div>
     </section>
     <section class="readings">
       <h2>Today's Readings</h2>
-      <div class="reading"><span class="r-label">First Reading</span><span class="r-cite"><a href="https://bible.usccb.org/bible/malachi/3?1">Malachi 3:1-4, 23-24</a></span></div>
-      <div class="reading"><span class="r-label">Responsorial Psalm</span><span class="r-cite"><a href="https://bible.usccb.org/bible/psalms/25?4">Psalm 25:4-5ab, 8-9, 10 and 14</a></span></div>
-      <div class="reading"><span class="r-label">Gospel</span><span class="r-cite"><a href="https://bible.usccb.org/bible/luke/1?57">Luke 1:57-66</a></span></div>
-      <div class="gist">God sends a messenger to clear the way, and Elizabeth&#x27;s son is born and named John, the one who will do it.</div>
-      <a class="full-link" href="https://bible.usccb.org/bible/readings/122326.cfm">Full readings at USCCB →</a>
+      <div class="reading"><span class="r-label">First Reading</span><span class="r-cite"><a href="https://bible.usccb.org/bible/2samuel/7?1">2 Samuel 7:1-5, 8b-12, 14a, 16</a></span></div>
+      <div class="reading"><span class="r-label">Responsorial Psalm</span><span class="r-cite"><a href="https://bible.usccb.org/bible/psalms/89?2">Psalm 89:2-3, 4-5, 27 and 29</a></span></div>
+      <div class="reading"><span class="r-label">Gospel</span><span class="r-cite"><a href="https://bible.usccb.org/bible/luke/1?67">Luke 1:67-79</a></span></div>
+      <div class="gist">David wants to build God a house, and God answers that he will build David one, a throne that lasts; Zechariah sings that the promise is finally arriving, a dawn from on high for those in darkness.</div>
+      <a class="full-link" href="https://bible.usccb.org/bible/readings/122426.cfm">Full readings at USCCB →</a>
     </section>
-    <footer>Updated Wednesday, December 23 · 5:34 AM ET</footer>
+    <footer>Updated Thursday, December 24 · 5:34 AM ET</footer>
   </div>
 </body>
 </html>
