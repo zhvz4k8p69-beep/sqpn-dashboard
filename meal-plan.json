@@ -1,61 +1,63 @@
 {
   "title": "This Week's Menu",
-  "range": "December 18 - 24, 2026",
-  "updated": "2026-12-17T19:49:43-05:00",
+  "range": "December 24 - 30, 2026",
+  "updated": "2026-12-23T20:30:16-05:00",
   "days": [
-    {
-      "date": "2026-12-18",
-      "day": "Friday",
-      "cook": "Melanie",
-      "meal": "Miso Glazed Salmon and White Fish",
-      "alt": null,
-      "events": []
-    },
-    {
-      "date": "2026-12-19",
-      "day": "Saturday",
-      "cook": "Dom",
-      "meal": "Soy Sauce Chicken Wings",
-      "alt": "Buffalo Wings",
-      "events": []
-    },
-    {
-      "date": "2026-12-20",
-      "day": "Sunday",
-      "cook": "Melanie",
-      "meal": "Instant Pot Pulled Pork",
-      "alt": null,
-      "events": []
-    },
-    {
-      "date": "2026-12-21",
-      "day": "Monday",
-      "cook": "Dom",
-      "meal": "Hamburgers and Hot Dogs",
-      "alt": null,
-      "events": []
-    },
-    {
-      "date": "2026-12-22",
-      "day": "Tuesday",
-      "cook": "Melanie",
-      "meal": "Cuban Rice and Beans",
-      "alt": null,
-      "events": []
-    },
-    {
-      "date": "2026-12-23",
-      "day": "Wednesday",
-      "cook": "Dom",
-      "meal": "Pasta and Sauce",
-      "alt": null,
-      "events": []
-    },
     {
       "date": "2026-12-24",
       "day": "Thursday",
       "cook": "Dom",
       "meal": "Steamed Lobster",
+      "alt": null,
+      "events": []
+    },
+    {
+      "date": "2026-12-25",
+      "day": "Friday",
+      "cook": "Dom & Melanie",
+      "meal": "Smorgasbord",
+      "alt": null,
+      "events": [
+        "Christmas Day"
+      ]
+    },
+    {
+      "date": "2026-12-26",
+      "day": "Saturday",
+      "cook": "Dom",
+      "meal": "Pork Tenderloin with Dijon Marsala",
+      "alt": null,
+      "events": []
+    },
+    {
+      "date": "2026-12-27",
+      "day": "Sunday",
+      "cook": "Dom",
+      "meal": "Italian Chicken Soup with Parmesan Dumplings",
+      "alt": null,
+      "events": []
+    },
+    {
+      "date": "2026-12-28",
+      "day": "Monday",
+      "cook": "Melanie",
+      "meal": "Quiche",
+      "alt": null,
+      "events": []
+    },
+    {
+      "date": "2026-12-29",
+      "day": "Tuesday",
+      "cook": "Melanie",
+      "meal": "Tuna Sandwiches",
+      "alt": "Insalata Mista con Tonno e Uovo",
+      "events": []
+    },
+    {
+      "date": "2026-12-30",
+      "day": "Wednesday",
+      "cook": "Dom",
+      "meal": "Japanese Fried Chicken (Karaage)",
       "alt": null,
       "events": []
     }
