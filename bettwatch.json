@@ -1,6 +1,14 @@
 {
   "episodes" : [
     {
+      "airDate" : "2027-01-03",
+      "code" : "S01E03",
+      "network" : "HBO",
+      "poster" : "https://image.tmdb.org/t/p/w154/zqhAvZvEQ51ocWegraztkwAEucN.jpg",
+      "show" : "Harry Potter",
+      "title" : "Episode 3"
+    },
+    {
       "airDate" : "2027-01-06",
       "code" : "S09E01",
       "network" : "ABC",
@@ -31,6 +39,14 @@
       "poster" : "https://image.tmdb.org/t/p/w154/6XnA02VRG4dhBpTZWGZuXQdYGDW.jpg",
       "show" : "Fire Country",
       "title" : "It’s Here"
+    },
+    {
+      "airDate" : "2027-01-10",
+      "code" : "S01E04",
+      "network" : "HBO",
+      "poster" : "https://image.tmdb.org/t/p/w154/zqhAvZvEQ51ocWegraztkwAEucN.jpg",
+      "show" : "Harry Potter",
+      "title" : "Episode 4"
     },
     {
       "airDate" : "2027-01-13",
@@ -137,6 +153,14 @@
       "title" : "Closure"
     },
     {
+      "airDate" : "2027-01-17",
+      "code" : "S01E05",
+      "network" : "HBO",
+      "poster" : "https://image.tmdb.org/t/p/w154/zqhAvZvEQ51ocWegraztkwAEucN.jpg",
+      "show" : "Harry Potter",
+      "title" : "Episode 5"
+    },
+    {
       "airDate" : "2027-01-20",
       "code" : "S02E01",
       "network" : "Disney+",
@@ -185,6 +209,14 @@
       "title" : "Objects of Utility"
     },
     {
+      "airDate" : "2027-01-24",
+      "code" : "S01E06",
+      "network" : "HBO",
+      "poster" : "https://image.tmdb.org/t/p/w154/zqhAvZvEQ51ocWegraztkwAEucN.jpg",
+      "show" : "Harry Potter",
+      "title" : "Episode 6"
+    },
+    {
       "airDate" : "2027-01-25",
       "code" : "S09E11",
       "network" : "CBS",
@@ -225,6 +257,14 @@
       "title" : "Bold Move"
     },
     {
+      "airDate" : "2027-01-31",
+      "code" : "S01E07",
+      "network" : "HBO",
+      "poster" : "https://image.tmdb.org/t/p/w154/zqhAvZvEQ51ocWegraztkwAEucN.jpg",
+      "show" : "Harry Potter",
+      "title" : "Episode 7"
+    },
+    {
       "airDate" : "2027-02-03",
       "code" : "S09E05",
       "network" : "ABC",
@@ -247,7 +287,15 @@
       "poster" : "https://image.tmdb.org/t/p/w154/6XnA02VRG4dhBpTZWGZuXQdYGDW.jpg",
       "show" : "Fire Country",
       "title" : "Risk a Lot to Save a Lot"
+    },
+    {
+      "airDate" : "2027-02-07",
+      "code" : "S01E08",
+      "network" : "HBO",
+      "poster" : "https://image.tmdb.org/t/p/w154/zqhAvZvEQ51ocWegraztkwAEucN.jpg",
+      "show" : "Harry Potter",
+      "title" : "Episode 8"
     }
   ],
-  "generated" : "2026-12-25T02:45:05Z"
+  "generated" : "2026-12-26T02:45:02Z"
 }
