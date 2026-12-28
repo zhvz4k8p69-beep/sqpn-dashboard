@@ -303,7 +303,15 @@
       "poster" : "https://image.tmdb.org/t/p/w154/70kTz0OmjjZe7zHvIDrq2iKW7PJ.jpg",
       "show" : "The Rookie",
       "title" : "Episode 6"
+    },
+    {
+      "airDate" : "2027-02-11",
+      "code" : "S03E06",
+      "network" : "Max",
+      "poster" : "https://image.tmdb.org/t/p/w154/kvFSpESyBZMjaeOJDx7RS3P1jey.jpg",
+      "show" : "The Pitt",
+      "title" : "11:00 A.M."
     }
   ],
-  "generated" : "2026-12-27T02:45:01Z"
+  "generated" : "2026-12-28T02:45:00Z"
 }
