@@ -162,6 +162,14 @@
     },
     {
       "airDate" : "2027-01-20",
+      "code" : "S02E02",
+      "network" : "Disney+",
+      "poster" : "https://image.tmdb.org/t/p/w154/eiJeWeCAEZAmRppnXHiTWDcCd3Q.jpg",
+      "show" : "Ahsoka",
+      "title" : "Episode 2"
+    },
+    {
+      "airDate" : "2027-01-20",
       "code" : "S02E01",
       "network" : "Disney+",
       "poster" : "https://image.tmdb.org/t/p/w154/eiJeWeCAEZAmRppnXHiTWDcCd3Q.jpg",
@@ -226,11 +234,11 @@
     },
     {
       "airDate" : "2027-01-27",
-      "code" : "S02E02",
+      "code" : "S02E03",
       "network" : "Disney+",
       "poster" : "https://image.tmdb.org/t/p/w154/eiJeWeCAEZAmRppnXHiTWDcCd3Q.jpg",
       "show" : "Ahsoka",
-      "title" : "Episode 2"
+      "title" : "Episode 3"
     },
     {
       "airDate" : "2027-01-27",
@@ -313,5 +321,5 @@
       "title" : "11:00 A.M."
     }
   ],
-  "generated" : "2026-12-28T02:45:00Z"
+  "generated" : "2026-12-30T09:00:04Z"
 }
