@@ -8,7 +8,7 @@
 <style>
   /* --u: one sizing step. Tracks height on wide screens (dining room) and width on
      narrow ones (office block), so text shrinks to fit instead of overflowing. */
-  :root { --u: min(1vh, 1.567vw); }
+  :root { --u: calc(0.85 * min(1vh, 1.567vw)); }
   html, body { height: 100%; overflow: hidden; }
   * { box-sizing: border-box; margin: 0; padding: 0; }
   body { background: #14110f; color: #f3ede4; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; min-height: 100vh; display: flex; justify-content: center; }
@@ -38,41 +38,46 @@
   <div class="frame">
   <header>
     <h1>This Week's Menu</h1>
-    <div class="range">December 24 - 30, 2026</div>
+    <div class="range">December 31, 2026 - January 7, 2027</div>
   </header>
   <div class="days">
     <div class="day">
-      <div class="day-head"><span class="day-name">THURSDAY</span><span class="day-date">December 24</span><span class="cook cook-dom">Dom</span></div>
-      <div class="meal">Steamed Lobster</div>
+      <div class="day-head"><span class="day-name">THURSDAY</span><span class="day-date">December 31</span><span class="cook cook-mel">Melanie</span></div>
+      <div class="meal">Egg-Lemon Soup with Chicken (Avgolemono)</div>
     </div>
     <div class="day">
-      <div class="day-head"><span class="day-name">FRIDAY</span><span class="day-date">December 25</span><span class="cook cook-both">Dom &amp; Melanie</span></div>
-      <div class="meal">Smorgasbord</div>
-      <div class="event">Christmas Day</div>
+      <div class="day-head"><span class="day-name">FRIDAY</span><span class="day-date">January 1</span><span class="cook cook-dom">Dom</span></div>
+      <div class="meal">Top Round Roast Beef</div>
+      <div class="event">New Year&#x27;s Day</div>
     </div>
     <div class="day">
-      <div class="day-head"><span class="day-name">SATURDAY</span><span class="day-date">December 26</span><span class="cook cook-dom">Dom</span></div>
-      <div class="meal">Pork Tenderloin with Dijon Marsala</div>
-    </div>
-    <div class="day">
-      <div class="day-head"><span class="day-name">SUNDAY</span><span class="day-date">December 27</span><span class="cook cook-dom">Dom</span></div>
-      <div class="meal">Italian Chicken Soup with Parmesan Dumplings</div>
-    </div>
-    <div class="day">
-      <div class="day-head"><span class="day-name">MONDAY</span><span class="day-date">December 28</span><span class="cook cook-mel">Melanie</span></div>
+      <div class="day-head"><span class="day-name">SATURDAY</span><span class="day-date">January 2</span><span class="cook cook-mel">Melanie</span></div>
       <div class="meal">Quiche</div>
     </div>
     <div class="day">
-      <div class="day-head"><span class="day-name">TUESDAY</span><span class="day-date">December 29</span><span class="cook cook-mel">Melanie</span></div>
-      <div class="meal">Tuna Sandwiches</div>
-      <div class="alt">or Insalata Mista con Tonno e Uovo</div>
+      <div class="day-head"><span class="day-name">SUNDAY</span><span class="day-date">January 3</span><span class="cook cook-mel">Melanie</span></div>
+      <div class="meal">Tacos</div>
+      <div class="event">Lucy&#x27;s Birthday</div>
     </div>
     <div class="day">
-      <div class="day-head"><span class="day-name">WEDNESDAY</span><span class="day-date">December 30</span><span class="cook cook-dom">Dom</span></div>
-      <div class="meal">Japanese Fried Chicken (Karaage)</div>
+      <div class="day-head"><span class="day-name">MONDAY</span><span class="day-date">January 4</span><span class="cook cook-dom">Dom</span></div>
+      <div class="meal">Fried Rice</div>
+    </div>
+    <div class="day">
+      <div class="day-head"><span class="day-name">TUESDAY</span><span class="day-date">January 5</span><span class="cook cook-dom">Dom</span></div>
+      <div class="meal">Burritos</div>
+    </div>
+    <div class="day">
+      <div class="day-head"><span class="day-name">WEDNESDAY</span><span class="day-date">January 6</span><span class="cook cook-dom">Dom</span></div>
+      <div class="meal">Authentic Chicken Stir Fry</div>
+      <div class="event">Epiphany</div>
+    </div>
+    <div class="day">
+      <div class="day-head"><span class="day-name">THURSDAY</span><span class="day-date">January 7</span><span class="cook cook-dom">Dom</span></div>
+      <div class="meal">Grilled Pork Chops</div>
     </div>
   </div>
-  <footer>Updated Wednesday, December 23 · 8:30 PM ET</footer>
+  <footer>Updated Wednesday, December 30 · 7:06 PM ET</footer>
   </div>
 </body>
 </html>

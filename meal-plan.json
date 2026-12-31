@@ -1,63 +1,75 @@
 {
   "title": "This Week's Menu",
-  "range": "December 24 - 30, 2026",
-  "updated": "2026-12-23T20:30:16-05:00",
+  "range": "December 31, 2026 - January 7, 2027",
+  "updated": "2026-12-30T19:06:39-05:00",
   "days": [
     {
-      "date": "2026-12-24",
+      "date": "2026-12-31",
       "day": "Thursday",
-      "cook": "Dom",
-      "meal": "Steamed Lobster",
+      "cook": "Melanie",
+      "meal": "Egg-Lemon Soup with Chicken (Avgolemono)",
       "alt": null,
       "events": []
     },
     {
-      "date": "2026-12-25",
+      "date": "2027-01-01",
       "day": "Friday",
-      "cook": "Dom & Melanie",
-      "meal": "Smorgasbord",
+      "cook": "Dom",
+      "meal": "Top Round Roast Beef",
       "alt": null,
       "events": [
-        "Christmas Day"
+        "New Year's Day"
       ]
     },
     {
-      "date": "2026-12-26",
+      "date": "2027-01-02",
       "day": "Saturday",
-      "cook": "Dom",
-      "meal": "Pork Tenderloin with Dijon Marsala",
-      "alt": null,
-      "events": []
-    },
-    {
-      "date": "2026-12-27",
-      "day": "Sunday",
-      "cook": "Dom",
-      "meal": "Italian Chicken Soup with Parmesan Dumplings",
-      "alt": null,
-      "events": []
-    },
-    {
-      "date": "2026-12-28",
-      "day": "Monday",
       "cook": "Melanie",
       "meal": "Quiche",
       "alt": null,
       "events": []
     },
     {
-      "date": "2026-12-29",
-      "day": "Tuesday",
+      "date": "2027-01-03",
+      "day": "Sunday",
       "cook": "Melanie",
-      "meal": "Tuna Sandwiches",
-      "alt": "Insalata Mista con Tonno e Uovo",
+      "meal": "Tacos",
+      "alt": null,
+      "events": [
+        "Lucy's Birthday"
+      ]
+    },
+    {
+      "date": "2027-01-04",
+      "day": "Monday",
+      "cook": "Dom",
+      "meal": "Fried Rice",
+      "alt": null,
       "events": []
     },
     {
-      "date": "2026-12-30",
+      "date": "2027-01-05",
+      "day": "Tuesday",
+      "cook": "Dom",
+      "meal": "Burritos",
+      "alt": null,
+      "events": []
+    },
+    {
+      "date": "2027-01-06",
       "day": "Wednesday",
       "cook": "Dom",
-      "meal": "Japanese Fried Chicken (Karaage)",
+      "meal": "Authentic Chicken Stir Fry",
+      "alt": null,
+      "events": [
+        "Epiphany"
+      ]
+    },
+    {
+      "date": "2027-01-07",
+      "day": "Thursday",
+      "cook": "Dom",
+      "meal": "Grilled Pork Chops",
       "alt": null,
       "events": []
     }
