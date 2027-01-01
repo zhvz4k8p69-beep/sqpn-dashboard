@@ -182,7 +182,7 @@
       "network" : "ABC",
       "poster" : "https://image.tmdb.org/t/p/w154/70kTz0OmjjZe7zHvIDrq2iKW7PJ.jpg",
       "show" : "The Rookie",
-      "title" : "Episode 3"
+      "title" : "Run & Gun"
     },
     {
       "airDate" : "2027-01-21",
@@ -321,5 +321,5 @@
       "title" : "11:00 A.M."
     }
   ],
-  "generated" : "2026-12-30T09:00:04Z"
+  "generated" : "2027-01-01T02:45:06Z"
 }
