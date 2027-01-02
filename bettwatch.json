@@ -6,7 +6,7 @@
       "network" : "HBO",
       "poster" : "https://image.tmdb.org/t/p/w154/zqhAvZvEQ51ocWegraztkwAEucN.jpg",
       "show" : "Harry Potter",
-      "title" : "Episode 3"
+      "title" : "The Midnight Duel"
     },
     {
       "airDate" : "2027-01-06",
@@ -321,5 +321,5 @@
       "title" : "11:00 A.M."
     }
   ],
-  "generated" : "2027-01-01T02:45:06Z"
+  "generated" : "2027-01-02T09:00:00Z"
 }
